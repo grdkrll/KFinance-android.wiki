@@ -23,6 +23,14 @@ The Project was created to allow tracking finances of both a single person and a
 * Change Group Data
 * Join into a Group
 
+# Documentation
+
+To Generate documentation for the project run at the root of the project
+```console
+./gradlew dokkaHtmlMultiModule
+```
+> Documentation will be generated in the build/dokka/hmtl folder
+
 # How to compile the project
 
 In order to compile the project a string resource with name="google_sign_in_client_id" needs to be created. As a value paste a Google API Web application Clien ID token (the same as on the backend)
