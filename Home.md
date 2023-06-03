@@ -29,7 +29,7 @@ To Generate documentation for the project run at the root of the project
 ```console
 ./gradlew dokkaHtmlMultiModule
 ```
-> Documentation will be generated in the build/dokka/hmtl folder
+> Documentation will be generated in the build/dokka/html folder
 
 # How to compile the project
 
